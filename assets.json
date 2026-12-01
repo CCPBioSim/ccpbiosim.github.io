@@ -111,7 +111,7 @@
       "longdesc": "biosim-extractor is a tool for extracting simulation data from output files produced from molecular dynamics (MD) simulations of biomolecules and validating against biosim-schema",
       "pypi": true,
       "shortdesc": "A tool for extracting metadata from MD simulation outputs",
-      "version": "1.2.1"
+      "version": "1.2.2"
     },
     "biosimdb-interface": {
       "name": "BioSimDB Interface",
