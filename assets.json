@@ -95,7 +95,7 @@
       "longdesc": "The biomolecular simulation metadata schema used in the BioSimDR platform. It provides the canonical schema, field definitions, and validation assets used to standardize simulation metadata.",
       "pypi": true,
       "shortdesc": "Data schema for biomolecular simulation metadata",
-      "version": "1.2.0"
+      "version": "1.2.1"
     },
     "biosim-extractor": {
       "name": "BioSimDB Extractor",
