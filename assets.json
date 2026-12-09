@@ -338,6 +338,30 @@
       "longdesc": "",
       "name": "Uglymol Image",
       "shortdesc": "Uglymol container for hosted deployment as part of the structure validation workshop."
+    },
+    "fibrilgen-workshop": {
+      "latest": "2026-12-09",
+      "authors": "Chao-Yu Yang",
+      "category": "setup",
+      "longdesc": "",
+      "name": "FibrilGen",
+      "shortdesc": "This workshop demonstrates how to build self-assembling peptide cross-β nanostructures and nanofibrils."
+    },
+    "mdna-workshop": {
+      "latest": "2026-12-09",
+      "authors": "Thor van Heesch, Jocelyne Vreede",
+      "category": "setup",
+      "longdesc": "",
+      "name": "MDNA",
+      "shortdesc": "This workshop demonstrates how to build double stranded DNA with the MDNA software."
+    },
+    "shapespyer-workshop": {
+      "latest": "2026-12-09",
+      "authors": "Ales Kutsepau, Valeria Losasso, Andrey Brukhno",
+      "category": "setup",
+      "longdesc": "",
+      "name": "Shapespyer",
+      "shortdesc": "This workshop demonstrates how to build lipid assemblies using Shapespyer and Easy Shapes."
     }
   }
 }
