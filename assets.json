@@ -354,6 +354,14 @@
       "longdesc": "",
       "name": "MDNA",
       "shortdesc": "This workshop demonstrates how to build double stranded DNA with the MDNA software."
+    },
+    "shapespyer-workshop": {
+      "latest": "2026-12-09",
+      "authors": "Ales Kutsepau, Valeria Losasso, Andrey Brukhno",
+      "category": "setup",
+      "longdesc": "",
+      "name": "Shapespyer",
+      "shortdesc": "This workshop demonstrates how to build lipid assemblies using Shapespyer and Easy Shapes."
     }
   }
 }
