@@ -338,6 +338,14 @@
       "longdesc": "",
       "name": "Uglymol Image",
       "shortdesc": "Uglymol container for hosted deployment as part of the structure validation workshop."
+    },
+    "fibrilgen-workshop": {
+      "latest": "2026-12-09",
+      "authors": "Chao-Yu Yang",
+      "category": "setup",
+      "longdesc": "",
+      "name": "FibrilGen",
+      "shortdesc": "This workshop demonstrates how to build self-assembling peptide cross-β nanostructures and nanofibrils."
     }
   }
 }
