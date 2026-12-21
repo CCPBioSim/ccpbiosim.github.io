@@ -172,7 +172,7 @@
       "shortdesc": "CCPBioSim JupyterHub base container for use in other training workshops."
     },
     "ubiquitin-analysis-workshop": {
-      "latest": "2026-12-15",
+      "latest": "2026-12-21",
       "authors": "",
       "category": "analysis",
       "longdesc": "",
